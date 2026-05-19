@@ -12,7 +12,7 @@
 
 ###
 
-<p align="left">Dev Junior  - fullstack</p>
+<p align="left">Vibe Coder</p>
 
 ###
 
